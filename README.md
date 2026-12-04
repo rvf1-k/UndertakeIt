@@ -4,7 +4,7 @@ Aplicación web de gestión de tareas desarrollada en PHP siguiendo el patrón M
 
 La aplicación se encuentra desplegada y accesible en:
 
-https://undertakeit.free.nf
+~https://undertakeit.free.nf~ (Temporalmente Inactiva)
 
 ## Requisitos
 
